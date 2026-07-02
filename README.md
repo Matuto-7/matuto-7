@@ -1,23 +1,19 @@
-# 👾 **𝔐𝔞𝔱𝔥𝔢𝔲𝔰 | 𝔗𝔢𝔠𝔥 & 𝔗𝔞𝔠𝔱𝔦𝔠𝔞𝔩**
+<p align="center">
+  <img src="https://media.giphy.com/media/uSBNv4S05OqgBff2Q0/giphy.gif" width="350px" alt="Alucard Hellsing"/>
+</p>
 
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-<img width="540" height="303" alt="hellsing" src="https://github.com/user-attachments/assets/463ff0d3-71c4-408f-bf19-aa17bc42349b" />
-    </td>
-    <td width="50%">
-      <h3>Who Am I? 🎯</h3>
-      <p>Estudante de <b>Ciência da Computação</b> focado em <b>Segurança Cibernética</b>, Defesa Cibernética e Tecnologia Militar.</p>
-      <p>Atuo no desenvolvimento de laboratórios de redes, simulações de testes de invasão (Penetration Testing) e automação de scripts defensivos/ofensivos.</p>
-      <p><i>"Em missão constante para unir código, estratégia e proteção."</i></p>
-      
-      <p align="center">
-        <a href="mailto:mdescolado45@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"></a>
-        <a href="https://instagram.com/sueth_fxb"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-      </p>
-    </td>
-  </tr>
-</table>
+# <p align="center">🦠 𝔔𝔲𝔢𝔪 𝔰𝔬𝔲 𝔢𝔲? 🎯</p>
+
+<p align="center">
+  Estudante de <b>Ciência da Computação</b> focado em <b>Segurança Cibernética</b>, Defesa Cibernética e Tecnologia Militar.<br>
+  Atuo no desenvolvimento de laboratórios de redes, simulações de testes de invasão (Penetration Testing) e automação de scripts defensivos/ofensivos.<br>
+  <i>"Em missão constante para unir código, estratégia e proteção."</i>
+</p>
+
+<p align="center">
+  <a href="mailto:mdescolado45@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://instagram.com/sueth_fxb"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
 ---
 
@@ -57,6 +53,6 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=matuto-7&show_icons=true&theme=dark&title_color=ff0000&icon_color=ff0000&text_color=ffffff&bg_color=0d1117" alt="Matuto-7 GitHub Stats" />
-  <br>
+  <br><br>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=matuto-7&theme=dark&fire=ff0000&ring=ff0000&sideNums=ffffff&currStreakNum=ff0000" alt="GitHub Streak" />
 </p>
