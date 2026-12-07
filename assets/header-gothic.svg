@@ -1,22 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
 <title id="title">𝔪𝔞𝔱𝔲𝔱𝔬-7 — MATUTO-7</title>
-<desc id="desc">Banner gótico escuro com MATUTO-7 em letras fraktur, eclipse branco e cidade medieval em silhueta vermelha.</desc>
+<desc id="desc">Banner gótico com torres e castelos ao fundo, morcegos voando sobre o nome e eclipse luminoso.</desc>
+<style>
+@keyframes batFlightA { 0%{transform:translate(0,0) scale(1)} 50%{transform:translate(48px,-13px) scale(.92)} 100%{transform:translate(95px,2px) scale(1)} }
+@keyframes batFlightB { 0%{transform:translate(0,0) scale(.8)} 50%{transform:translate(-38px,11px) scale(1)} 100%{transform:translate(-76px,-2px) scale(.8)} }
+.bat-a{animation:batFlightA 6s ease-in-out infinite alternate;transform-origin:center}
+.bat-b{animation:batFlightB 7s ease-in-out infinite alternate;transform-origin:center}
+</style>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030305"/><stop offset=".62" stop-color="#100b10"/><stop offset="1" stop-color="#250b13"/></linearGradient>
- <linearGradient id="blood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c1425" stop-opacity=".2"/><stop offset="1" stop-color="#a51f3b" stop-opacity=".78"/></linearGradient>
- <radialGradient id="halo"><stop offset=".48" stop-color="#030305"/><stop offset=".54" stop-color="#030305"/><stop offset=".59" stop-color="#d7cbd2" stop-opacity=".95"/><stop offset=".64" stop-color="#8c6877" stop-opacity=".55"/><stop offset=".78" stop-color="#8c6877" stop-opacity="0"/></radialGradient>
+ <linearGradient id="blood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c1425" stop-opacity=".08"/><stop offset="1" stop-color="#a51f3b" stop-opacity=".75"/></linearGradient>
+ <radialGradient id="halo"><stop offset=".48" stop-color="#030305"/><stop offset=".54" stop-color="#030305"/><stop offset=".59" stop-color="#e8dfe5" stop-opacity=".98"/><stop offset=".64" stop-color="#9a7180" stop-opacity=".62"/><stop offset=".78" stop-color="#8c6877" stop-opacity="0"/></radialGradient>
  <pattern id="scan" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#fff" stroke-opacity=".035"/></pattern>
  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <g id="bat" fill="#050307">
+  <path d="M0 12 C-8 3 -15 0 -23 2 C-18 8 -18 15 -28 20 C-16 22 -9 18 -4 14 L0 23 L4 14 C9 18 16 22 28 20 C18 15 18 8 23 2 C15 0 8 3 0 12Z"/>
+  <path d="M-4 12 Q0 4 4 12 L2 20 L-2 20Z" fill="#170711"/>
+ </g>
 </defs>
 <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
 <rect width="1200" height="320" rx="16" fill="url(#scan)"/>
 <g stroke="#9b8b94" stroke-opacity=".58" stroke-width="2" fill="none"><path d="M18 20h30M18 20v30M1182 20h-30M1182 20v30M18 300h30M18 300v-30M1182 300h-30M1182 300v-30"/></g>
-<g fill="#8d7c86" opacity=".24" font-family="serif" font-style="italic"><text x="600" y="75" font-size="25">Gᵤᵥ + Λgᵤᵥ = (8πG/c⁴) Tᵤᵥ</text><text x="710" y="112" font-size="18">iℏ ∂ψ/∂t = Ĥψ</text><text x="770" y="235" font-size="17">max⁡Q(K⁺∇A)</text></g>
+<g fill="#8d7c86" opacity=".22" font-family="serif" font-style="italic"><text x="600" y="75" font-size="25">Gᵤᵥ + Λgᵤᵥ = (8πG/c⁴) Tᵤᵥ</text><text x="710" y="112" font-size="18">iℏ ∂ψ/∂t = Ĥψ</text><text x="770" y="235" font-size="17">max⁡Q(K⁺∇A)</text></g>
 <path d="M0 194H1200" stroke="#b9aab0" stroke-opacity=".3" stroke-width="1.5"/>
 <circle cx="925" cy="146" r="148" fill="url(#halo)" filter="url(#glow)"/>
 <circle cx="925" cy="146" r="76" fill="#020204" stroke="#e5dce2" stroke-opacity=".9" stroke-width="2"/>
-<path d="M0 226 L28 226 28 196 44 196 44 216 64 216 64 184 77 184 77 224 98 224 98 173 112 173 112 210 129 210 129 189 143 189 143 230 165 230 165 164 180 164 180 207 199 207 199 184 218 184 218 228 241 228 241 174 255 174 255 204 276 204 276 148 291 148 291 222 310 222 310 190 327 190 327 229 348 229 348 174 363 174 363 210 384 210 384 155 401 155 401 226 420 226 420 188 438 188 438 230 458 230 458 176 474 176 474 211 492 211 492 161 508 161 508 227 529 227 529 186 548 186 548 232 568 232 568 173 584 173 584 211 603 211 603 146 620 146 620 225 640 225 640 187 658 187 658 231 679 231 679 168 695 168 695 210 714 210 714 154 731 154 731 226 751 226 751 181 769 181 769 231 790 231 790 164 807 164 807 207 826 207 826 183 844 183 844 228 865 228 865 172 881 172 881 210 901 210 901 154 918 154 918 228 939 228 939 185 957 185 957 232 978 232 978 168 995 168 995 210 1014 210 1014 150 1030 150 1030 227 1051 227 1051 185 1068 185 1068 231 1088 231 1088 168 1105 168 1105 209 1124 209 1124 156 1140 156 1140 229 1160 229 1160 185 1177 185 1177 215 1200 215 1200 320 0 320Z" fill="url(#blood)"/>
-<path d="M0 274 L32 274 32 235 48 235 48 274 84 274 84 244 101 244 101 274 137 274 137 224 154 224 154 274 192 274 192 248 208 248 208 274 247 274 247 231 265 231 265 274 302 274 302 241 319 241 319 274 360 274 360 222 378 222 378 274 415 274 415 246 433 246 433 274 472 274 472 225 490 225 490 274 530 274 530 242 548 242 548 274 590 274 590 213 608 213 608 274 650 274 650 242 668 242 668 274 709 274 709 226 727 226 727 274 767 274 767 242 785 242 785 274 825 274 825 220 843 220 843 274 884 274 884 239 902 239 902 274 943 274 943 220 961 220 961 274 1000 274 1000 238 1018 238 1018 274 1059 274 1059 220 1077 220 1077 274 1117 274 1117 240 1135 240 1135 274 1175 274 1175 232 1200 232 1200 320 0 320Z" fill="#030305"/>
+<!-- Medieval skyline: distant castle towers, pointed roofs, battlements and spires -->
+<path d="M0 270 L20 270 L20 238 L35 238 L35 220 L48 238 L62 238 L62 270 L82 270 L82 230 L96 230 L96 212 L110 230 L124 230 L124 270 L145 270 L145 246 L160 246 L160 205 L175 185 L190 205 L190 246 L207 246 L207 270 L230 270 L230 226 L244 226 L244 206 L258 226 L272 226 L272 270 L296 270 L296 238 L310 238 L310 194 L326 176 L342 194 L342 238 L358 238 L358 270 L380 270 L380 232 L394 232 L394 210 L408 232 L422 232 L422 270 L448 270 L448 220 L462 220 L462 194 L476 220 L490 220 L490 270 L514 270 L514 236 L530 236 L530 202 L546 184 L562 202 L562 236 L580 236 L580 270 L603 270 L603 220 L618 220 L618 198 L632 220 L648 220 L648 270 L672 270 L672 230 L686 230 L686 206 L700 230 L716 230 L716 270 L740 270 L740 235 L754 235 L754 190 L770 170 L786 190 L786 235 L802 235 L802 270 L826 270 L826 224 L840 224 L840 204 L854 224 L870 224 L870 270 L894 270 L894 236 L910 236 L910 196 L926 178 L942 196 L942 236 L958 236 L958 270 L982 270 L982 230 L996 230 L996 208 L1010 230 L1026 230 L1026 270 L1050 270 L1050 220 L1064 220 L1064 198 L1078 220 L1094 220 L1094 270 L1118 270 L1118 236 L1132 236 L1132 205 L1148 187 L1164 205 L1164 236 L1180 236 L1180 270 L1200 270 L1200 320 L0 320Z" fill="#511322" opacity=".88"/>
+<!-- Foreground keep, church towers and sharp rooftops -->
+<path d="M0 294 L0 258 L24 258 L24 242 L40 258 L55 258 L55 294 L78 294 L78 246 L94 246 L94 226 L110 246 L126 246 L126 294 L151 294 L151 260 L169 260 L169 226 L185 202 L201 226 L201 260 L218 260 L218 294 L246 294 L246 250 L263 250 L263 234 L279 250 L296 250 L296 294 L320 294 L320 238 L338 238 L338 210 L356 238 L374 238 L374 294 L400 294 L400 258 L418 258 L418 224 L436 200 L454 224 L454 258 L472 258 L472 294 L498 294 L498 250 L514 250 L514 232 L530 250 L548 250 L548 294 L575 294 L575 246 L592 246 L592 218 L610 246 L628 246 L628 294 L654 294 L654 258 L672 258 L672 224 L690 200 L708 224 L708 258 L726 258 L726 294 L752 294 L752 250 L770 250 L770 232 L788 250 L806 250 L806 294 L832 294 L832 242 L850 242 L850 210 L868 242 L886 242 L886 294 L912 294 L912 256 L930 256 L930 220 L948 196 L966 220 L966 256 L984 256 L984 294 L1010 294 L1010 250 L1028 250 L1028 232 L1046 250 L1064 250 L1064 294 L1090 294 L1090 246 L1108 246 L1108 218 L1126 246 L1144 246 L1144 294 L1170 294 L1170 260 L1185 260 L1185 242 L1200 260 L1200 320 L0 320Z" fill="#030305"/>
+<!-- Narrow lancet windows -->
+<g fill="#a52b49" opacity=".5"><path d="M180 270v-27q7-14 14 0v27zM346 280v-30q8-15 16 0v30zM444 280v-29q8-15 16 0v29zM700 280v-30q8-15 16 0v30zM858 280v-29q8-15 16 0v29zM956 280v-30q8-15 16 0v30zM1115 280v-27q7-14 14 0v27z"/></g>
+<!-- Flying bats crossing the name -->
+<g class="bat-a"><use href="#bat" x="300" y="116" transform="translate(300 116)"/></g>
+<g class="bat-b"><use href="#bat" x="545" y="88" transform="translate(545 88) scale(.72)"/></g>
+<g class="bat-a" style="animation-delay:-2.5s"><use href="#bat" transform="translate(690 142) scale(.55)"/></g>
 <g fill="#e8dce2" opacity=".8"><circle cx="56" cy="132" r="2"/><circle cx="290" cy="90" r="1.5"/><circle cx="512" cy="54" r="1.5"/><circle cx="792" cy="85" r="2"/><circle cx="1064" cy="119" r="1.5"/><circle cx="1145" cy="190" r="2"/></g>
 <g font-family="monospace"><text x="62" y="58" fill="#aaa0a8" font-size="13" letter-spacing="4">SYS://MATUTO-7</text><text x="1060" y="48" fill="#b9aeb5" font-size="10" letter-spacing="3">ONLINE</text><circle cx="1140" cy="44" r="4" fill="#c52d49"/></g>
 <text x="48" y="178" fill="#f0eaf0" font-family="serif" font-size="118" font-weight="bold" letter-spacing="1" filter="url(#glow)">𝔪𝔞𝔱𝔲𝔱𝔬-7</text>
