@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header-gothic.svg" width="100%" alt="Banner gótico MATUTO-7 com eclipse e cidade medieval" />
+<img src="assets/m7-castle-banner.svg" width="100%" alt="Banner MATUTO-7 com castelo gótico, morcegos e eclipse" />
 
 <p><strong>Estudante de ADS · Desenvolvedor em formação · Entusiasta de Linux e cibersegurança</strong></p>
 
