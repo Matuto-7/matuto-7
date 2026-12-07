@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="MATUTO-7 — desenvolvimento, Linux e cibersegurança" />
+<img src="assets/header.svg" width="100%" alt="MATUTO-7 em tipografia gótica, com atmosfera sombria e eclipse" />
 
 <p><strong>Estudante de ADS · Desenvolvedor em formação · Entusiasta de Linux e cibersegurança</strong></p>
 
@@ -8,9 +8,11 @@
 <a href="mailto:matheuslopesdossantos004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-252a36?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 <a href="https://github.com/Matuto-7?tab=repositories"><img src="https://img.shields.io/badge/REPOSITÓRIOS-Explorar-e63946?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" /></a>
 
-<br />
-
+<table align="center">
+<tr><td align="center">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=4200&pause=1100&color=C9B7C2&center=true&vCenter=true&width=720&lines=%3E+O+p%C3%A1ssaro+de+Hermes+%C3%A9+meu+nome..." alt="O pássaro de Hermes é meu nome..." />
+</td></tr>
+</table>
 
 </div>
 
