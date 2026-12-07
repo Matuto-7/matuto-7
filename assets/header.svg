@@ -1,27 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">MATUTO-7 — terminal workspace</title>
-<desc id="desc">Banner escuro com estética gótica de terminal, brilho vermelho discreto e linhas de circuito.</desc>
+<title id="title">MATUTO-7</title>
+<desc id="desc">MATUTO-7 em tipografia gótica, atmosfera sombria, eclipse luminoso e detalhes vermelhos.</desc>
 <style>
-@keyframes emerge { 0% { opacity:0; filter:blur(8px); letter-spacing:14px; } 55% { opacity:.72; filter:blur(2px); } 100% { opacity:1; filter:blur(0); letter-spacing:2px; } }
-@keyframes pulse { 0%,100% { opacity:.55; } 50% { opacity:1; } }
-@keyframes cursor { 0%,49% { opacity:1; } 50%,100% { opacity:.15; } }
-.name { animation:emerge 3.2s ease-out both; }
-.glow { animation:pulse 4s ease-in-out infinite; }
-.cursor { animation:cursor 1.1s steps(2,end) infinite; }
+@keyframes reveal { 0% { opacity:0; filter:blur(12px); letter-spacing:18px; } 65% { opacity:.75; filter:blur(2px); } 100% { opacity:1; filter:blur(0); letter-spacing:3px; } }
+@keyframes breathe { 0%,100% { opacity:.65; } 50% { opacity:1; } }
+.name { animation:reveal 3.5s ease-out both; }
+.eclipse { animation:breathe 5s ease-in-out infinite; }
 </style>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070910"/><stop offset=".55" stop-color="#111522"/><stop offset="1" stop-color="#1b1019"/></linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#681b2b"/><stop offset=".55" stop-color="#d33a50"/><stop offset="1" stop-color="#f1a0a8"/></linearGradient>
-  <radialGradient id="shade"><stop offset="0" stop-color="#a51e39" stop-opacity=".23"/><stop offset="1" stop-color="#070910" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7d8ba6" stroke-opacity=".09" stroke-width="1"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050507"/><stop offset=".62" stop-color="#151116"/><stop offset="1" stop-color="#08090d"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#54101f"/><stop offset=".55" stop-color="#c52d49"/><stop offset="1" stop-color="#ed9aa8"/></linearGradient>
+ <radialGradient id="halo"><stop offset=".48" stop-color="#050507"/><stop offset=".58" stop-color="#050507"/><stop offset=".68" stop-color="#9b6674" stop-opacity=".8"/><stop offset=".78" stop-color="#9b6674" stop-opacity="0"/><stop offset="1" stop-color="#050507" stop-opacity="0"/></radialGradient>
+ <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff" stroke-opacity=".035"/></pattern>
 </defs>
 <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-<rect width="1200" height="320" rx="18" fill="url(#grid)"/>
-<ellipse cx="520" cy="150" rx="560" ry="230" fill="url(#shade)"/>
-<path d="M0 252H1200" stroke="#a52b43" stroke-opacity=".65" stroke-width="2"/>
-<path d="M0 260H420L455 225H610" fill="none" stroke="#b12c47" stroke-opacity=".5" stroke-width="2"/>
-<path d="M1200 78H1010L980 108H900" fill="none" stroke="#6b7897" stroke-opacity=".5" stroke-width="2"/>
-<g fill="none" stroke="#8c9bb8" stroke-opacity=".42" stroke-width="2"><circle cx="1010" cy="78" r="5"/><circle cx="610" cy="225" r="5"/><path d="M1000 78h-35v-22h-48"/></g>
-<g font-family="monospace"><text x="72" y="76" fill="#8992a5" font-size="16" letter-spacing="4">SYS://MATUTO-7</text><text class="name" x="68" y="174" fill="#e8e5e8" font-size="76" font-weight="700" letter-spacing="2" style="filter:drop-shadow(0 0 12px #8f203d)">MATUTO-7</text><rect class="glow" x="72" y="194" width="520" height="5" rx="2.5" fill="url(#accent)"/><text x="74" y="235" fill="#b9b7c1" font-size="20" letter-spacing="2">DESENVOLVIMENTO  /  LINUX  /  CYBERSECURITY</text><text x="74" y="286" fill="#70798c" font-size="13" letter-spacing="3">LEARN  •  BUILD  •  TEST  •  CONTRIBUTE</text></g>
-<g transform="translate(900 115)"><rect width="220" height="112" rx="12" fill="#080a10" stroke="#403040"/><circle cx="20" cy="20" r="5" fill="#a7354d"/><circle cx="38" cy="20" r="5" fill="#a58c66"/><circle cx="56" cy="20" r="5" fill="#617b71"/><text x="18" y="58" fill="#d34b62" font-family="monospace" font-size="18">$</text><text x="42" y="58" fill="#dedbe2" font-family="monospace" font-size="16">m7hub --start</text><text x="18" y="86" fill="#858090" font-family="monospace" font-size="12">workspace ready</text><rect class="cursor" x="143" y="76" width="8" height="13" fill="#d34b62"/></g>
+<rect width="1200" height="320" rx="18" fill="url(#scan)"/>
+<g stroke="#8b7b84" stroke-opacity=".55" fill="none"><path d="M18 20h28M18 20v28M1182 20h-28M1182 20v28M18 300h28M18 300v-28M1182 300h-28M1182 300v-28"/></g>
+<path d="M0 260H1200" stroke="#792036" stroke-opacity=".45"/>
+<path d="M0 245H420L455 212H620" fill="none" stroke="#a52c48" stroke-opacity=".45" stroke-width="2"/>
+<g class="eclipse"><circle cx="925" cy="145" r="142" fill="url(#halo)"/><circle cx="925" cy="145" r="76" fill="#020204" stroke="#c9aab4" stroke-opacity=".75" stroke-width="2"/></g>
+<g font-family="monospace"><text x="62" y="58" fill="#8f8790" font-size="13" letter-spacing="4">SYS://MATUTO-7</text><text class="name" x="55" y="180" fill="#e9e4e8" font-family="'UnifrakturCook','Old English Text MT',Georgia,serif" font-size="104" font-weight="bold" letter-spacing="3" style="filter:drop-shadow(0 0 10px #a34b62)">MATUTO-7</text><rect x="62" y="202" width="585" height="4" rx="2" fill="url(#red)"/><text x="64" y="242" fill="#c3b8bf" font-size="17" letter-spacing="2">DESENVOLVIMENTO  /  LINUX  /  CYBERSECURITY</text><text x="64" y="282" fill="#777079" font-size="12" letter-spacing="3">LEARN  •  BUILD  •  TEST  •  CONTRIBUTE</text><text x="1060" y="48" fill="#aaa0a8" font-size="10" letter-spacing="3">ONLINE</text><circle cx="1140" cy="44" r="4" fill="#c52d49"/></g>
 </svg>
