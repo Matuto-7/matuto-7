@@ -32,8 +32,8 @@
 <!-- Narrow lancet windows -->
 <g fill="#a52b49" opacity=".5"><path d="M180 270v-27q7-14 14 0v27zM346 280v-30q8-15 16 0v30zM444 280v-29q8-15 16 0v29zM700 280v-30q8-15 16 0v30zM858 280v-29q8-15 16 0v29zM956 280v-30q8-15 16 0v30zM1115 280v-27q7-14 14 0v27z"/></g>
 <!-- Flying bats crossing the name -->
-<g class="bat-a"><use href="#bat" x="300" y="116" transform="translate(300 116)"/></g>
-<g class="bat-b"><use href="#bat" x="545" y="88" transform="translate(545 88) scale(.72)"/></g>
+<g class="bat-a"><use href="#bat" transform="translate(300 116)"/></g>
+<g class="bat-b"><use href="#bat" transform="translate(545 88) scale(.72)"/></g>
 <g class="bat-a" style="animation-delay:-2.5s"><use href="#bat" transform="translate(690 142) scale(.55)"/></g>
 <g fill="#e8dce2" opacity=".8"><circle cx="56" cy="132" r="2"/><circle cx="290" cy="90" r="1.5"/><circle cx="512" cy="54" r="1.5"/><circle cx="792" cy="85" r="2"/><circle cx="1064" cy="119" r="1.5"/><circle cx="1145" cy="190" r="2"/></g>
 <g font-family="monospace"><text x="62" y="58" fill="#aaa0a8" font-size="13" letter-spacing="4">SYS://MATUTO-7</text><text x="1060" y="48" fill="#b9aeb5" font-size="10" letter-spacing="3">ONLINE</text><circle cx="1140" cy="44" r="4" fill="#c52d49"/></g>
