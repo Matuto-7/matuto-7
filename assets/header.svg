@@ -1,17 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
 <title id="title">MATUTO-7 — terminal workspace</title>
-<desc id="desc">Banner escuro com estética de terminal, linhas de circuito e identidade M7.</desc>
+<desc id="desc">Banner escuro com estética gótica de terminal, brilho vermelho discreto e linhas de circuito.</desc>
+<style>
+@keyframes emerge { 0% { opacity:0; filter:blur(8px); letter-spacing:14px; } 55% { opacity:.72; filter:blur(2px); } 100% { opacity:1; filter:blur(0); letter-spacing:2px; } }
+@keyframes pulse { 0%,100% { opacity:.55; } 50% { opacity:1; } }
+@keyframes cursor { 0%,49% { opacity:1; } 50%,100% { opacity:.15; } }
+.name { animation:emerge 3.2s ease-out both; }
+.glow { animation:pulse 4s ease-in-out infinite; }
+.cursor { animation:cursor 1.1s steps(2,end) infinite; }
+</style>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090d16"/><stop offset="1" stop-color="#151c2b"/></linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e63946"/><stop offset="1" stop-color="#ff6b6b"/></linearGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7d8ba6" stroke-opacity=".12" stroke-width="1"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070910"/><stop offset=".55" stop-color="#111522"/><stop offset="1" stop-color="#1b1019"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#681b2b"/><stop offset=".55" stop-color="#d33a50"/><stop offset="1" stop-color="#f1a0a8"/></linearGradient>
+  <radialGradient id="shade"><stop offset="0" stop-color="#a51e39" stop-opacity=".23"/><stop offset="1" stop-color="#070910" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7d8ba6" stroke-opacity=".09" stroke-width="1"/></pattern>
 </defs>
 <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
 <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
-<path d="M0 252H1200" stroke="#e63946" stroke-opacity=".75" stroke-width="2"/>
-<path d="M0 260H420L455 225H610" fill="none" stroke="#e63946" stroke-opacity=".45" stroke-width="2"/>
-<path d="M1200 78H1010L980 108H900" fill="none" stroke="#6ea8fe" stroke-opacity=".55" stroke-width="2"/>
-<g fill="none" stroke="#6ea8fe" stroke-opacity=".45" stroke-width="2"><circle cx="1010" cy="78" r="5"/><circle cx="610" cy="225" r="5"/><path d="M1000 78h-35v-22h-48"/></g>
-<g font-family="monospace"><text x="72" y="76" fill="#9aa8bd" font-size="16" letter-spacing="4">SYS://MATUTO-7</text><text x="68" y="174" fill="#f4f7fb" font-size="76" font-weight="700" letter-spacing="2">MATUTO-7</text><rect x="72" y="194" width="520" height="5" rx="2.5" fill="url(#accent)"/><text x="74" y="235" fill="#c5cede" font-size="20" letter-spacing="2">DESENVOLVIMENTO  /  LINUX  /  CYBERSECURITY</text><text x="74" y="286" fill="#75839a" font-size="13" letter-spacing="3">LEARN  •  BUILD  •  TEST  •  CONTRIBUTE</text></g>
-<g transform="translate(900 115)"><rect width="220" height="112" rx="12" fill="#080c13" stroke="#34445d"/><circle cx="20" cy="20" r="5" fill="#e63946"/><circle cx="38" cy="20" r="5" fill="#e0ad45"/><circle cx="56" cy="20" r="5" fill="#56b881"/><text x="18" y="58" fill="#e63946" font-family="monospace" font-size="18">$</text><text x="42" y="58" fill="#e8edf5" font-family="monospace" font-size="16">m7hub --start</text><text x="18" y="86" fill="#8291a8" font-family="monospace" font-size="12">workspace ready_</text></g>
+<ellipse cx="520" cy="150" rx="560" ry="230" fill="url(#shade)"/>
+<path d="M0 252H1200" stroke="#a52b43" stroke-opacity=".65" stroke-width="2"/>
+<path d="M0 260H420L455 225H610" fill="none" stroke="#b12c47" stroke-opacity=".5" stroke-width="2"/>
+<path d="M1200 78H1010L980 108H900" fill="none" stroke="#6b7897" stroke-opacity=".5" stroke-width="2"/>
+<g fill="none" stroke="#8c9bb8" stroke-opacity=".42" stroke-width="2"><circle cx="1010" cy="78" r="5"/><circle cx="610" cy="225" r="5"/><path d="M1000 78h-35v-22h-48"/></g>
+<g font-family="monospace"><text x="72" y="76" fill="#8992a5" font-size="16" letter-spacing="4">SYS://MATUTO-7</text><text class="name" x="68" y="174" fill="#e8e5e8" font-size="76" font-weight="700" letter-spacing="2" style="filter:drop-shadow(0 0 12px #8f203d)">MATUTO-7</text><rect class="glow" x="72" y="194" width="520" height="5" rx="2.5" fill="url(#accent)"/><text x="74" y="235" fill="#b9b7c1" font-size="20" letter-spacing="2">DESENVOLVIMENTO  /  LINUX  /  CYBERSECURITY</text><text x="74" y="286" fill="#70798c" font-size="13" letter-spacing="3">LEARN  •  BUILD  •  TEST  •  CONTRIBUTE</text></g>
+<g transform="translate(900 115)"><rect width="220" height="112" rx="12" fill="#080a10" stroke="#403040"/><circle cx="20" cy="20" r="5" fill="#a7354d"/><circle cx="38" cy="20" r="5" fill="#a58c66"/><circle cx="56" cy="20" r="5" fill="#617b71"/><text x="18" y="58" fill="#d34b62" font-family="monospace" font-size="18">$</text><text x="42" y="58" fill="#dedbe2" font-family="monospace" font-size="16">m7hub --start</text><text x="18" y="86" fill="#858090" font-family="monospace" font-size="12">workspace ready</text><rect class="cursor" x="143" y="76" width="8" height="13" fill="#d34b62"/></g>
 </svg>
