@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/Banner%20g%C3%B3tico%20cyberpunk%20animado.gif" width="100%" alt="Banner GIF animado MATUTO-7 com castelo gótico, morcegos e indicador online" />
+<img src="assets/matuto7-castle-pixel-art.gif" width="100%" alt="Banner animado MATUTO-7 em pixel art com castelo gótico, lua vermelha e morcegos" />
 
 <p><strong>Estudante de ADS · Desenvolvedor em formação · Entusiasta de Linux e cibersegurança</strong></p>
 
