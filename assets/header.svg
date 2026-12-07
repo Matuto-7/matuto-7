@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">MATUTO-7 — terminal workspace</title>
+<desc id="desc">Banner escuro com estética de terminal, linhas de circuito e identidade M7.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090d16"/><stop offset="1" stop-color="#151c2b"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e63946"/><stop offset="1" stop-color="#ff6b6b"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7d8ba6" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+<path d="M0 252H1200" stroke="#e63946" stroke-opacity=".75" stroke-width="2"/>
+<path d="M0 260H420L455 225H610" fill="none" stroke="#e63946" stroke-opacity=".45" stroke-width="2"/>
+<path d="M1200 78H1010L980 108H900" fill="none" stroke="#6ea8fe" stroke-opacity=".55" stroke-width="2"/>
+<g fill="none" stroke="#6ea8fe" stroke-opacity=".45" stroke-width="2"><circle cx="1010" cy="78" r="5"/><circle cx="610" cy="225" r="5"/><path d="M1000 78h-35v-22h-48"/></g>
+<g font-family="monospace"><text x="72" y="76" fill="#9aa8bd" font-size="16" letter-spacing="4">SYS://MATUTO-7</text><text x="68" y="174" fill="#f4f7fb" font-size="76" font-weight="700" letter-spacing="2">MATUTO-7</text><rect x="72" y="194" width="520" height="5" rx="2.5" fill="url(#accent)"/><text x="74" y="235" fill="#c5cede" font-size="20" letter-spacing="2">DESENVOLVIMENTO  /  LINUX  /  CYBERSECURITY</text><text x="74" y="286" fill="#75839a" font-size="13" letter-spacing="3">LEARN  •  BUILD  •  TEST  •  CONTRIBUTE</text></g>
+<g transform="translate(900 115)"><rect width="220" height="112" rx="12" fill="#080c13" stroke="#34445d"/><circle cx="20" cy="20" r="5" fill="#e63946"/><circle cx="38" cy="20" r="5" fill="#e0ad45"/><circle cx="56" cy="20" r="5" fill="#56b881"/><text x="18" y="58" fill="#e63946" font-family="monospace" font-size="18">$</text><text x="42" y="58" fill="#e8edf5" font-family="monospace" font-size="16">m7hub --start</text><text x="18" y="86" fill="#8291a8" font-family="monospace" font-size="12">workspace ready_</text></g>
+</svg>
