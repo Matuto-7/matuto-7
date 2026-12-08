@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/matuto7-castle-pixel-art.gif" width="100%" alt="Banner animado MATUTO-7 em pixel art com castelo gótico, lua vermelha e morcegos" />
+<img src="assets/matuto7-pixel-art-wide.gif" width="100%" alt="Banner animado MATUTO-7 em pixel art com castelo gótico, lua vermelha e morcegos" />
 
 <p><strong>Estudante de ADS · Desenvolvedor em formação · Entusiasta de Linux e cibersegurança</strong></p>
 
