@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="58" viewBox="0 0 760 58" role="img" aria-labelledby="title">
+  <title id="title">O pássaro de Hermes é meu nome...</title>
+  <text x="380" y="39"
+        text-anchor="middle"
+        font-family="'JetBrains Mono', 'Courier New', monospace"
+        font-size="22"
+        font-weight="700"
+        letter-spacing="0.3"
+        fill="#C9B7C2"
+        stroke="#080609"
+        stroke-width="5"
+        stroke-linejoin="round"
+        paint-order="stroke fill"> &gt; O pássaro de Hermes é meu nome... </text>
+</svg>
