@@ -11,7 +11,7 @@
 <table align="center" cellpadding="0" cellspacing="0">
 <tr>
 <td bgcolor="#9B315F" align="center"><strong><font color="#FFFFFF"> SYS://MATUTO-7 </font></strong></td>
-<td bgcolor="#241321" align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=4200&pause=1100&color=C9B7C2&background=241321&center=true&vCenter=true&width=560&height=42&lines=%3E+O+p%C3%A1ssaro+de+Hermes+%C3%A9+meu+nome..." alt="O pássaro de Hermes é meu nome, com efeito de digitação" /></td>
+<td bgcolor="#241321" align="center"><img src="assets/hermes-typing.svg" alt="O pássaro de Hermes é meu nome, com efeito de digitação" /></td>
 <td bgcolor="#9B315F" align="center"><strong><font color="#FFFFFF"> ONLINE </font></strong></td>
 </tr>
 </table>
