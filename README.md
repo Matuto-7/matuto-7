@@ -16,7 +16,7 @@
 
 ---
 
-## 01 // Sobre
+## ![01 // Sobre](assets/sobre.svg)
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS) na Unopar**. Tenho interesse em desenvolvimento de software, sistemas Linux e segurança da informação.
 
@@ -24,7 +24,7 @@ Uso este espaço para construir projetos, registrar meus estudos e colaborar com
 
 > **Objetivo:** transformar estudo em projetos reais, evoluindo um passo de cada vez.
 
-## 02 // Arsenal
+## ![02 // Arsenal](assets/arsenal.svg)
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,c,bash,linux,kali,git,github&theme=dark" alt="Python, C, Bash, Linux, Kali Linux, Git e GitHub" />
@@ -44,7 +44,7 @@ Uso este espaço para construir projetos, registrar meus estudos e colaborar com
 
 *As tecnologias acima refletem ferramentas que utilizo, estudo ou estou explorando — não representam domínio profissional de todas elas.*
 
-## 03 // Missões
+## ![03 // Missões](assets/missoes.svg)
 
 | Projeto | Descrição |
 | :--- | :--- |
@@ -52,19 +52,19 @@ Uso este espaço para construir projetos, registrar meus estudos e colaborar com
 | **[Estudos de segurança com Python](https://github.com/Matuto-7/meus-estudos-de-seguranca-com-Python)** | Repositório de estudos e experimentos com Python relacionados à segurança. |
 | **[Jornada Acadêmica — ADS](https://github.com/Matuto-7/ADS-Unopar-Jornada-Academica)** | Anotações, exercícios, códigos e projetos organizados pelas disciplinas da graduação. |
 
-## 04 // Open source
+## ![04 // Open source](assets/open-source.svg)
 
 ### [open-source-radar](https://github.com/TanbirRamim/open-source-radar)
 
 Contribuo com testes automatizados e melhorias de qualidade em um projeto open source. É uma oportunidade de praticar colaboração, leitura de código existente e fluxo de contribuição com pull requests.
 
-## 05 // Formação e aprendizado
+## ![05 // Formação e aprendizado](assets/formacao.svg)
 
 - **Análise e Desenvolvimento de Sistemas** — Unopar · em andamento
 - **Introduction to Cybersecurity** — Cisco Networking Academy
 - **Microsoft Excel Avançado** — Fundação Bradesco · 65 horas
 
-## 06 // Próximos passos
+## ![06 // Próximos passos](assets/proximos-passos.svg)
 
 - Evoluir o M7HUB e documentar suas funcionalidades.
 - Aprofundar fundamentos de redes, Linux e segurança da informação.
