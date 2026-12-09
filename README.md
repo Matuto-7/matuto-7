@@ -8,13 +8,9 @@
 <a href="mailto:matheuslopesdossantos004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-252a36?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 <a href="https://github.com/Matuto-7?tab=repositories"><img src="https://img.shields.io/badge/REPOSITÓRIOS-Explorar-e63946?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" /></a>
 
-<table align="center" cellpadding="0" cellspacing="0">
-<tr>
-<td bgcolor="#9B315F" align="center"><strong><font color="#FFFFFF"> SYS://MATUTO-7 </font></strong></td>
-<td align="center"><img src="assets/hermes-typing.svg" alt="O pássaro de Hermes é meu nome, com efeito de digitação" /></td>
-<td bgcolor="#9B315F" align="center"><strong><font color="#FFFFFF"> ONLINE </font></strong></td>
-</tr>
-</table>
+<p align="center">
+  <img src="assets/hermes-typing.svg" alt="O pássaro de Hermes é meu nome, com efeito de digitação" />
+</p>
 
 </div>
 
