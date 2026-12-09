@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 52" width="880" height="52" role="img" aria-labelledby="title">
+<title id="title">O pássaro de Hermes é meu nome...</title>
+<defs>
+  <clipPath id="typing"><rect x="90" y="0" width="0" height="52"><animate attributeName="width" values="0;700;700;0" keyTimes="0;0.48;0.88;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<rect x="72" y="5" width="736" height="42" rx="7" fill="#08080a" stroke="#29292e"/>
+<text x="98" y="33" fill="#ffffff" font-family="JetBrains Mono,Consolas,monospace" font-size="19" font-weight="700" clip-path="url(#typing)">&gt; O pássaro de Hermes é meu nome...</text>
+<rect x="98" y="16" width="8" height="20" fill="#ffffff">
+  <animate attributeName="x" values="98;674;674;98" keyTimes="0;0.48;0.88;1" dur="9s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="1;1;0;1" dur="0.9s" repeatCount="indefinite"/>
+</rect>
+</svg>
