@@ -9,7 +9,7 @@
 <a href="https://github.com/Matuto-7?tab=repositories"><img src="https://img.shields.io/badge/REPOSITÓRIOS-Explorar-e63946?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" /></a>
 
 <p align="center">
-  <img src="assets/hermes-typing.svg" alt="O pássaro de Hermes é meu nome, com efeito de digitação" />
+  <img src="assets/hermes-typing-v3.svg" alt="O pássaro de Hermes é o meu nome, devorando minhas asas para me domesticar" />
 </p>
 
 </div>
