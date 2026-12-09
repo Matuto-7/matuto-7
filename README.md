@@ -10,7 +10,7 @@
 
 <table align="center">
 <tr><td align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=4200&pause=1100&color=C9B7C2&center=true&vCenter=true&width=720&lines=%3E+O+p%C3%A1ssaro+de+Hermes+%C3%A9+meu+nome..." alt="O pássaro de Hermes é meu nome..." />
+<img src="assets/hermes-phrase.svg" width="100%" alt="O pássaro de Hermes é meu nome, em letras monoespaçadas com contorno preto" />
 </td></tr>
 </table>
 
