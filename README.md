@@ -27,7 +27,11 @@ Uso este espaço para construir projetos, registrar meus estudos e colaborar com
 ## ![02 // Arsenal](assets/arsenal.svg)
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,bash,linux,kali,git,github&theme=dark" alt="Python, C, Bash, Linux, Kali Linux, Git e GitHub" />
+  <img src="https://skillicons.dev/icons?i=python,c,bash,js,linux,kali,git,github&theme=dark" alt="Python, C, Bash, Linux, Kali Linux, Git e GitHub" />
+</div>
+
+<div align="center">
+<img src="assets/skills-curriculo.svg" alt="Skills: Python, Java, C/C++, JavaScript, TypeScript, SQL, React.js, Node.js, GCP, AWS, Linux, Shell, Software Architecture, Scrum" width="100%">
 </div>
 
 ### Desenvolvimento
