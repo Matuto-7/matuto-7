@@ -35,7 +35,7 @@ Uso este espaço para construir projetos, registrar meus estudos e colaborar com
 </div>
 
 ### Desenvolvimento
-<kbd>Python</kbd> <kbd>C</kbd> <kbd>Bash</kbd> <kbd>Automação</kbd>
+<kbd>Python</kbd> <kbd>C</kbd> <kbd>Bash</kbd> <kbd>Automação</kbd> <kbd>JavaScript</kbd> <kbd>TypeScript</kbd> <kbd>Java</kbd> <kbd>SQL</kbd>
 
 ### Sistemas e ambiente
 <kbd>Linux</kbd> <kbd>Kali Linux</kbd> <kbd>Zsh</kbd> <kbd>tmux</kbd>
@@ -44,7 +44,7 @@ Uso este espaço para construir projetos, registrar meus estudos e colaborar com
 <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>Termux</kbd>
 
 ### Em aprendizado
-<kbd>JavaScript</kbd> <kbd>TypeScript</kbd> <kbd>Java</kbd> <kbd>SQL</kbd> <kbd>Redes</kbd> <kbd>Fundamentos de cibersegurança</kbd>
+<kbd>Redes</kbd> <kbd>Fundamentos de cibersegurança</kbd>
 
 *As tecnologias acima refletem ferramentas que utilizo, estudo ou estou explorando — não representam domínio profissional de todas elas.*
 
