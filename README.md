@@ -46,11 +46,12 @@ Uso este espaço para construir projetos, registrar meus estudos e colaborar com
 
 ## ![03 // Missões](assets/missoes.svg)
 
-| Projeto | Descrição |
-| :--- | :--- |
-| **[M7HUB](https://github.com/Matuto-7/m7hub)** | Projeto pessoal para organizar o ambiente de terminal e gerenciar sessões de trabalho com Zsh e tmux. |
-| **[Estudos de segurança com Python](https://github.com/Matuto-7/meus-estudos-de-seguranca-com-Python)** | Repositório de estudos e experimentos com Python relacionados à segurança. |
-| **[Jornada Acadêmica — ADS](https://github.com/Matuto-7/ADS-Unopar-Jornada-Academica)** | Anotações, exercícios, códigos e projetos organizados pelas disciplinas da graduação. |
+<div align="center">
+<img src="assets/projetos-header.svg" alt="Projeto | Descrição" width="100%"><br>
+<a href="https://github.com/Matuto-7/m7hub"><img src="assets/projeto-m7hub.svg" alt="M7HUB" width="100%"></a><br>
+<a href="https://github.com/Matuto-7/meus-estudos-de-seguranca-com-Python"><img src="assets/projeto-estudos-seguranca.svg" alt="Estudos de segurança com Python" width="100%"></a><br>
+<a href="https://github.com/Matuto-7/ADS-Unopar-Jornada-Academica"><img src="assets/projeto-jornada-ads.svg" alt="Jornada Acadêmica — ADS" width="100%"></a>
+</div>
 
 ## ![04 // Open source](assets/open-source.svg)
 
