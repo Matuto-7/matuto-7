@@ -4,9 +4,9 @@
 
 <p><strong>Estudante de ADS · Desenvolvedor em formação · Entusiasta de Linux e cibersegurança</strong></p>
 
-<a href="https://www.linkedin.com/in/matheus-lopes-146787348/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:matheuslopesdossantos004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-252a36?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://github.com/Matuto-7?tab=repositories"><img src="https://img.shields.io/badge/REPOSITÓRIOS-Explorar-e63946?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" /></a>
+<a href="https://www.linkedin.com/in/matheus-lopes-146787348/"><img src="assets/contato-linkedin.svg" alt="LinkedIn" /></a>
+<a href="mailto:matheuslopesdossantos004@gmail.com"><img src="assets/contato-email.svg" alt="E-mail" /></a>
+<a href="https://github.com/Matuto-7?tab=repositories"><img src="assets/contato-repositorios.svg" alt="Repositórios" /></a>
 
 <p align="center">
   <img src="assets/hermes-typing-v3.svg" alt="O pássaro de Hermes é o meu nome, devorando minhas asas para me domesticar" />
